@@ -114,7 +114,7 @@ ctx.stroke();
 
 
 ## OUTPUT
-<img width="1380" height="853" alt="Screenshot 2026-12-11 213734" src="https://github.com/user-attachments/assets/ca1e7a18-5b87-474c-8bf6-6522e4e02bf6" />
+<img width="1380" height="853" alt="Screenshot 2026-12-11 213734" src="https://github.com/user-attachments/assets/0e92cbea-3680-43f2-9ad6-86e680948178" />
 
 
 
