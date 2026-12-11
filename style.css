@@ -1,0 +1,31 @@
+
+body {
+    background: linear-gradient(120deg, pink, lightblue);
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background: white;
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px gray;
+}
+
+h1 {
+    color: purple;
+}
+
+p {
+    color: gray;
+}
+
+canvas {
+    background: white;
+    border: 2px solid purple;
+    border-radius: 10px;
+}
