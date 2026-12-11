@@ -114,7 +114,6 @@ ctx.stroke();
 
 
 ## OUTPUT
-<img width="1380" height="853" alt="Screenshot 2026-12-11 213734" src="https://github.com/user-attachments/assets/446b4dcf-1fc6-4a1d-a62f-e64b925051be" />
+<img width="1380" height="853" alt="Screenshot 2026-12-11 213734" src="https://github.com/user-attachments/assets/7112c40e-2466-478a-88e5-7d44cf91b206" />
 
-## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
